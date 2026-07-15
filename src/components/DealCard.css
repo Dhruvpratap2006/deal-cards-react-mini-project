@@ -1,0 +1,36 @@
+.deal-card {
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 220px;
+  height: 260px;
+  text-align: center;
+  font-family: serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.deal-prices {
+  background-color: #dcb35c;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.old-prices {
+  text-decoration: line-through;
+  color: #555;
+}
+
+.new-prices {
+  font-weight: bold;
+  color: #000;
+}
+
+.deals-wrapper {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
