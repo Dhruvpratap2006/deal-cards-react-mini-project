@@ -1,16 +1,38 @@
-# React + Vite
+# Deal Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React practice project — a "Blockbuster Deals" style card grid for computer accessories, rebuilt from a design screenshot using React.
 
-Currently, two official plugins are available:
+Built as a first hands-on exercise in component structure, props, and rendering lists.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What this covers
 
-## React Compiler
+- Breaking a repeating UI into a reusable component (`DealCard`) instead of copy-pasting JSX 4 times
+- Passing data into components via **props**
+- Rendering a list with **`.map()`**, including the `key` prop and why it matters
+- Component file structure — one component per file, `export default` / `import`
+- Basic **Flexbox** layout — cards laid out in a row, and a column layout inside each card to pin the price strip to the bottom regardless of title length
+- Component-level CSS (each component imports its own stylesheet)
+- Styling a strikethrough old price next to a bold new price
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech used
 
-## Expanding the ESLint configuration
+- React (Vite)
+- Plain CSS (Flexbox)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
+
+## Project structure
+
+\`\`\`
+src/
+ ├── App.jsx              # holds the deals data array, maps it into cards
+ ├── App.css
+ └── components/
+      ├── DealCard.jsx     # single card component, driven entirely by props
+      └── DealCard.css
+\`\`\`
